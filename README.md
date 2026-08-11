@@ -3,7 +3,13 @@
 ## RU
 Auto-Map-Changer [FORK] - форк плагина (от 2024 года), который меняет на заданную вами карту (из конфига) при неактивности на сервере, но с некоторыми исправлениями. Плагин полезен тем, у кого "онлайн" на серверах только за счет одной карты.
 
-### В этой версии было исправлено
+### Что нового в 1.2.1
+- Плагин пересобран под .NET 10 и CounterStrikeSharp 1.0.371.
+- Логика работы не менялась.
+
+> Требуется CounterStrikeSharp 1.0.371 или новее. Для старых сборок CounterStrikeSharp используйте версию 1.1.0.
+
+### Ранее было исправлено (1.1.0)
 - Смена карты повторно, даже если заданная карта в конфиге уже отображалась на сервере.
 - Исправление, когда плагин независимо от конфига использовал стандартное значение 180 секунд для смены карты. Теперь любое значение, заданное пользователем, берется в расчет.
 
@@ -14,7 +20,7 @@ Auto-Map-Changer [FORK] - форк плагина (от 2024 года), кото
 
 ### Установка
 1. Установите [CounterStrikeSharp](https://github.com/roflmuffin/CounterStrikeSharp) и [Metamod:Source](https://www.sourcemm.net/downloads.php/?branch=master).
-2. Скачайте последний релиз: [Auto-Map-Changer [FORK] Releases](https://github.com/TheBunya/Auto-Map-Changer-FORK-/releases/latest).
+2. Скачайте последний релиз: [Auto-Map-Changer [FORK] Releases](https://github.com/extmexe/Auto-Map-Changer-FORK-/releases/latest).
 3. Распакуйте архив и загрузите файлы на игровой сервер.
 
 ### Конфиг
@@ -43,7 +49,13 @@ Auto-Map-Changer [FORK] - форк плагина (от 2024 года), кото
 ## EN
 Auto-Map-Changer [FORK] is a fork of the 2024 plugin that switches the server to a configured map when the server is inactive, with several fixes applied. This plugin is useful for servers where player activity mostly depends on one map.
 
-### Fixed in this version
+### What's new in 1.2.1
+- Rebuilt against .NET 10 and CounterStrikeSharp 1.0.371.
+- No behaviour changes.
+
+> Requires CounterStrikeSharp 1.0.371 or newer. For older CounterStrikeSharp builds use version 1.1.0.
+
+### Previously fixed (1.1.0)
 - Fixed repeated map changes even when the configured target map was already active on the server.
 - Fixed an issue where the plugin used the default 180-second delay regardless of config. Now any user-defined value is respected.
 
@@ -54,7 +66,7 @@ Auto-Map-Changer [FORK] is a fork of the 2024 plugin that switches the server to
 
 ### Installation
 1. Install [CounterStrikeSharp](https://github.com/roflmuffin/CounterStrikeSharp) and [Metamod:Source](https://www.sourcemm.net/downloads.php/?branch=master).
-2. Download the latest release: [Auto-Map-Changer [FORK] Releases](https://github.com/TheBunya/Auto-Map-Changer-FORK-/releases/latest).
+2. Download the latest release: [Auto-Map-Changer [FORK] Releases](https://github.com/extmexe/Auto-Map-Changer-FORK-/releases/latest).
 3. Unpack the archive and upload files to your game server.
 
 ### Config

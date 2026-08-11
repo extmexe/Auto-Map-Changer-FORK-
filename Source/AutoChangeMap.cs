@@ -12,7 +12,7 @@ namespace AutoMapChanger;
 public class AutoMapChanger : BasePlugin
 {
     public override string ModuleName => "Auto Map Changer";
-    public override string ModuleVersion => "1.1.0";
+    public override string ModuleVersion => "1.2.1";
     public override string ModuleAuthor => "extm.exe";
 
     private Config _config = null!;
